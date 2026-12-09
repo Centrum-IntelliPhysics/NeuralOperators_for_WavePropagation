@@ -1,33 +1,41 @@
 cff-version: 1.2.0
-title: "GNS vs Neural Operators"
-message: "If you use this code, please cite our paper and/or this repository."
+title: "Temporal Extrapolation of Elastic Seismic Wave Propagation in Layered Media Using Neural Operators"
+message: "If you use this code, please cite the paper below."
 type: software
-
 authors:
   - given-names: "Dibyajyoti"
     family-names: "Nayak"
     affiliation: "Johns Hopkins University"
-
-repository-code: "https://github.com/Centrum-IntelliPhysics/GNS_vs_NOs"
-
+  - given-names: "Yuze"
+    family-names: "Pu"
+    affiliation: "University of Utah"
+  - given-names: "Kami"
+    family-names: "Mohammadi"
+    affiliation: "University of Utah"
+  - given-names: "Somdatta"
+    family-names: "Goswami"
+    affiliation: "Johns Hopkins University"
+repository-code: "https://github.com/Centrum-IntelliPhysics/NeuralOperators_for_WavePropagation"
 keywords:
-  - scientific machine learning
-  - graph neural networks
-  - neural operators
-  - PDEs
   - operator learning
-
-license: MIT
-
-version: 1.0
-date-released: 2026-03-25
-
+  - temporal extrapolation
+  - DeepONet
+  - Fourier neural operator
+  - seismic wave propagation
+  - site response
+license: Apache-2.0
 preferred-citation:
   type: article
-  title: "GNS vs Neural Operators"
+  title: "Temporal Extrapolation of Elastic Seismic Wave Propagation in Layered Media Using Neural Operators"
   authors:
     - given-names: "Dibyajyoti"
       family-names: "Nayak"
-  year: 2025
-  journal: "arXiv"
-  url: "https://arxiv.org/abs/2509.06154"
+    - given-names: "Yuze"
+      family-names: "Pu"
+    - given-names: "Kami"
+      family-names: "Mohammadi"
+    - given-names: "Somdatta"
+      family-names: "Goswami"
+  year: 2026
+  journal: "arXiv preprint"
+  url: "https://arxiv.org/abs/2611.25130"
