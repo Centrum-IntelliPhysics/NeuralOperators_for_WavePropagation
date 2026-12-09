@@ -40,22 +40,22 @@ Mean and median peak-normalized RMSE across profiles, over the full evaluation w
 | Shallow, 3.5 Hz | [0, 1) s | [1, 2] s | 0.53% | 0.52% | 0.61% | 0.60% |
 | Shallow, 6 Hz | [0, 0.5) s | [0.5, 1.5] s | 2.31% | 2.31% | 2.82% | 2.82% |
 
-Below are results for the shallow profile with 6 Hz excitation, where the extrapolation interval is twice as long as the training interval.
+Below are results for the shallow profile with 3.5 Hz excitation, trained on [0, 1) s and rolled out to 2 s.
 
 <p align="center">
-<img src="assets/surface_base_shallow6hz.png" width="95%" alt="Surface and base velocity histories">
+<img src="assets/surface_base_shallow35hz.png" width="95%" alt="Surface and base velocity histories">
 </p>
 <p align="center"><em>Surface and base velocity histories for the profiles with the lowest, near-median and highest error. Shading marks the extrapolation interval.</em></p>
 
 <p align="center">
-<img src="assets/seismogram_shallow6hz.png" width="95%" alt="Depth-time velocity seismograms">
+<img src="assets/seismogram_shallow35hz.png" width="95%" alt="Depth-time velocity seismograms">
 </p>
 <p align="center"><em>Depth-time velocity seismograms for the same profiles: reference (left) and prediction (right).</em></p>
 
 <p align="center">
-<img src="assets/error_distribution_shallow6hz.png" width="95%" alt="Error distribution">
+<img src="assets/error_distribution_shallow35hz.png" width="95%" alt="Error distribution">
 </p>
-<p align="center"><em>Distribution of the profile-wise error over 1000 profiles (left) and the error at each time level during the rollout (right).</em></p>
+<p align="center"><em>Distribution of the profile-wise error over 500 profiles (left) and the error at each time level during the rollout (right).</em></p>
 
 ## Repository structure
 
